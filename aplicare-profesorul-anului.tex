@@ -1,7 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 
 % character encoding
-\usepackage{ucs}
+%\usepackage{ucs}
 \usepackage[utf8x]{inputenc}
 \usepackage[english,romanian]{babel}
 
@@ -15,7 +15,15 @@
 % no indent
 \usepackage{parskip}
 
-\usepackage{url}
+%\usepackage{url}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=cyan,
+    pdfpagemode=FullScreen,
+}
 
 % required when changes are made to page layout lengths
 %\AtBeginDocument{\recomputelengths}
@@ -40,15 +48,15 @@ Activitățile în care sunt implicat acoperă, în general, trei aspecte pe car
 \begin{itemize}
   \item \textbf{open source}: ceea ce realizăm să fie public și deschis colaborării
   \item \textbf{mentorat}: relația de mentorat este fundametală pentru o educație profundă, care să treacă dincolo de transferul de cunoaștere și de competențe, către acela de creștere / dezvoltare personală și profesională
-  \item \textbf{comunități}: educația sănătoasă se realizează având acces și fiind implicat în comunități cu interese similare; dinamica unei comunități acoperă atât nevoia de învățare a nou-veniților, cât și dorința de a da înapoi (``giving back'') a ``veteranilor'' în comunitate
+  \item \textbf{comunități}: educația sănătoasă se realizează având acces și fiind implicat în comunități cu interese similare; dinamica unei comunități acoperă atât nevoia de învățare a nou-veniților, cât și dorința de a da înapoi (,,giving back'') a ,,veteranilor'' în comunitate
 \end{itemize}
 
 Pentru că la bază sunt o persoană tehnică, aspectele de mai sus se așează peste domenii tehnice în care activez și în care implic studenții și colaboratorii mei:
 
 \begin{itemize}
-  \item \textbf{sisteme de operare}
-  \item \textbf{securitate cibernetică}
-  \item \textbf{infrastructură digitală}
+  \item \textbf{sisteme de operare}: implicare în cursurile de Utilizarea sistemelor de operare, Programarea calculatoarelor și limbaje de programare 2, Sisteme de operare; implicare în proiectele / comunitățile Unikraft, NuttX
+  \item \textbf{securitate cibernetică}: implicare în cursurile de ,,Software Security and Privacy'', ,,Security of Mobile Device''; organizarea ,,Security Summer School''; implicarea în proiectele / comunitățile Malus Security, OpenCRS
+  \item \textbf{infrastructură digitală}: implicare în infrastructura de feedback a universității, implicare în aspecte de digitalizare a procesului didactic: dezvoltare de conținut, prezentare conținut, livrare conținut, evaluare automată
 \end{itemize}
 
 În baza profilului meu, construit în acești 19 ani de implicare în comunitatea universității, și în baza realizărilor din ultimul an, pe care le prezint în continuare, aplic la concursul PROFESORUL ANULUI, organizat de POLITEHNICA București.
@@ -67,38 +75,113 @@ Criterii (de șters în varianta finală):
 Fără nici o excepție, materialele pe care le folosesc în procesul didactic curricular și în activitățile educaționale extracurriculare sunt publice, în format open source.
 Pot fi accesate și, pentru cei interesați, preluate, îmbunătățite și refolosite.
 Materialele pot fi evaluate și folosite de oricine este interesat.
-În particular, TODO: Cehia, Timișoara.
+În particular, materialele publice de la \href{https://linux-kernel-labs.github.io/refs/heads/master/}{cursul de Sisteme de operare 2} sunt folosite de Petr Zemanek, de la \href{https://fit.cvut.cz/en/faculty/people/17004-doc-rndr-ing-petr-zemanek-csc/teaching}{CVUT - Czech Technical University in Prague}.
+La fel, materialele publice de la \href{https://cs-pub-ro.github.io/operating-systems/}{cursul de Sisteme de operare} sunt folosite de Cosmin Ancuți de la Universitatea Politehnică din Timișoara.
 
 Mai jos sunt linkuri la materialele publice, și la repository-urile open source corespunzătoare:
 
 \begin{itemize}
   \item Utilizarea sistemelor de operare
+    \begin{itemize}
+      \item \href{https://ocw.cs.pub.ro/courses/uso}{site}
+      \item \href{https://github.com/systems-cs-pub-ro/uso}{GitHub}
+      \item \href{https://github.com/systems-cs-pub-ro/uso-lab-book}{GitHub - carte laborator}
+      \item \href{https://github.com/systems-cs-pub-ro/carte-uso}{GitHub - carte}
+    \end{itemize}
   \item Programarea calculatoarelor și limbaje de programare 2
+    \begin{itemize}
+      \item \href{https://cs-pub-ro.github.io/hardware-software-interface/}{site}
+      \item \href{https://github.com/cs-pub-ro/hardware-software-interface}{GitHub - laborator}
+      \item \href{https://github.com/systems-cs-pub-ro/iocla}{GitHub}
+    \end{itemize}
   \item Sisteme de operare
+    \begin{itemize}
+      \item \href{https://github.com/systems-cs-pub-ro/iocla}{site}
+      \item \href{https://github.com/cs-pub-ro/operating-systems}{GitHub}
+    \end{itemize}
   \item Sisteme de operare 2 (cursul în forma curentă nu se mai ține)
+    \begin{itemize}
+      \item \href{https://linux-kernel-labs.github.io/}{site}
+      \item \href{https://github.com/linux-kernel-labs}{GitHub}
+    \end{itemize}
   \item Software Security and Privacy
+    \begin{itemize}
+      \item \href{https://github.com/systems-cs-pub-ro/sis}{site}
+      \item \href{https://elf.cs.pub.ro/sis/}{GitHub}
+    \end{itemize}
   \item Security of Mobile Devices
+    \begin{itemize}
+      \item \href{https://github.com/cs-pub-ro/security-of-mobile-devices}{GitHub}
+    \end{itemize}
   \item Security Summer School
+    \begin{itemize}
+      \item \href{https://security.cs.pub.ro/summer-school/wiki/}{wiki}
+      \item \href{https://open-education-hub.github.io/binary-security/}{site}
+      \item \href{https://github.com/open-education-hub/binary-security}{GitHub}
+    \end{itemize}
   \item Unikraft Summer Workshops
+    \begin{itemize}
+      \item \href{https://unikraft.org/hackathons}{site}
+      \item \href{https://github.com/unikraft/docs/tree/main/content/hackathons}{GitHub}
+    \end{itemize}
   \item Cursul de dezvoltare liberă
+    \begin{itemize}
+      \item \href{https://github.com/rosedu?q=workshop&type=all&language=&sort=}{GitHub}
+    \end{itemize}
   \item Cybersecurity Workshops
+    \begin{itemize}
+      \item \href{https://github.com/open-education-hub/cybersec-workshop}{GitHub}
+    \end{itemize}
 \end{itemize}
 
 Sunt maintainer-ul, la nivelul universității, a instanței enterprise GitHub a universității.
-De asemenea, gestionez organizații folosite în sprijin didactic și pentru comunități și cercetare: `cs-pub-ro` și `systems-cs-pub-ro`.
+De asemenea, gestionez organizații folosite în sprijin didactic și pentru comunități și cercetare: \url{https://github.com/cs-pub-ro}, \url{https://github.com/systems-cs-pub-ro}, \url{https://github.com/open-education-hub}, \url{https://github.com/malus-security}, \url{https://github.com/open-crs}, \url{https://github.com/unikraft}.
 
-De extins:
+În baza activității didactice și a interacțiunii cu studenții, primesc feedback pe care îl consider foarte bun.
+Anul trecut am primit, ca titular de curs am primit 87 de feedback-uri - procent de completare 27.10\%, cu evaluarea cursurilor 4.29 și evaluarea mea 4.60.
+Ca titular de aplicații am primit 47 de feedbackuri cu o evaluare de 4.88.
+Câteva extrase din feedback-uri:
 
 \begin{itemize}
-  \item sumar feedback obținut de mine, snippeturi de feedback
-  \item sumar feedback obținut de mine
-  \item quizuri interactive
-  \item înregistrări cursuri, preînregistrări
-  \item examinare orală + examen de sinteză SO
-  \item examinare orală teme
-  \item feedback SO: analiză personală - acea analiză din vacanța de iarnă
-  \item toate resursele sunt publice: SO, IOCLA, USO, SSP + extracurricular: CDL, SSS, USW
+  \item \textit{Imi place modul de predare al lui Razvan si mi se pare ca formatul de dialog ne ajuta sa fim atenti.}
+  \item \textit{RD - un prof excelent cu explicatii excelente}
+  \item \textit{RD regele}
+  \item \textit{Dl. Rughinis e foarte energic, iar cursul de anul 1 mi se pare o introducere foarte buna la lumea IT. Dl. Deaconescu e rege.}
 \end{itemize}
+
+Totodată, la ultimul curs de Sisteme de operare din semestrul 1 2024-2025, am colectat un feedback live de la cursanți.
+Am avut 84 de completări, cu rezultatele într-o analiză de tip Relevanță - Evaluare indicate \href{https://docs.google.com/document/d/1iI1Jo6w7n55y6ODjhT3sP4AUjSj7rRby1nmglAt9iAw/edit?usp=sharing}{aici}.
+
+În partea didactică, sunt susținătorul ideii că trebuie să avem o interactivitate cât mai bună în timpul cursurilor și laboratoarelor.
+Și să ajungem la cât mai mulți studenți.
+De aceea, în cadrul cursurilor și laboratoarelor pe care le organizez pun accentul pe cât mai multe discuții și întrebări.
+Acestea au rolul de a dezvolta gândirea individuală, gândirea critică și capacitatea de înțelegere.
+Și în aceste activități, folosesc cât mai multe forme de (auto)evaluare precum quizuri folosind platforma Moodle sau Teams la care răspund toți participanții și pe care apoi le evaluăm și le discutăm.
+Acestea sunt foarte importante pentru a valida înțelegerea noțiunilor din partea tuturor cursanților.
+În prezent, la un curs de 2 ore, organizez 4 quiz-uri care să fie rezolvate în timpul cursurilor și un feedback de final de curs, pentru analiza cursului și ajustarea pentru viitor.
+
+Totodată, părțile de curs și, desigur, cele de laborator, sunt bogate în demonstrații.
+Arătăm scenarii reale, pe software și infrastructură reală, legate de ce se întâmplă în situații concrete.
+Aceste demonstrații și tutoriale sunt foarte importante pentru a conecta conceptele prezentate la aspecte practice, decupate din experiențe inginerești.
+În absența acestora, cursurile ar deveni o formă relativ ternă de înșiruire a unor noțiuni.
+
+În secolul tehnologiei, materialele trebuie să fie adaptate facilităților pe care le oferă Internetul și modului în care studenții sunt obișnuiți să consume conținut.
+De aceea înregistrez cursurile pe care le predau și le ofer apoi cursanților pentru parcurgere ulterioară.
+În acest an universitar, pentru o mai bună eficiență a consumului de conținut, materialele de curs sunt înregistrate separat, pentru o formă cursivă.
+Fiecare curs este înregistrat, apoi împărțit în secvențe specifice unui subiect și apoi prezentat studenților.
+
+Suplimentar formatului video, formate vizuale precum diagrame sunt foarte importante pentru înțelegerea noțiunilor.
+Realizez diagrame și grafice care apoi sunt disponibile public cursanților (pe site sau pe GitHub).
+Aceste materiale sunt realizate în utilitare moderne, accesibile web, precum \href{https://app.diagrams.net/} sau \href{https://app.excalidraw.com/}.
+
+Pe partea de evaluare, am avut preferință pentru evaluare practică.
+Din momentul pandemiei, am introdus evaluarea orală.
+Încercăm cât mai mult să avem evaluare orală, de tip interviu, la disciplinele unde sunt implicat.
+La Sisteme de operare, examenul are două componente: a) oral; b) de sinteză, pe un scenariu dat.
+La disciplinele precum Utilizarea sistemelor de operare și Programarea calculatoarelor și limbaje de programare 2, examenul este practic.
+
+Cred că avem în tehnologie o mulțime de soluții pentru a realiza o amplificare a calității și scalabilității actului didactic și a modului de evaluare.
+Publicând conținut, realizând conținut vizual și video, folosind demonstrații practice, folosind moduri de evaluare constante și automate, putem să creștem nivelul calitativ și să creștem activitatea noastră didactică.
 
 \section*{Relația cu studenții}
 
@@ -111,7 +194,18 @@ Criterii (de șters în varianta finală):
   \item Implicarea în activități extracurriculare și proiecte studențești.
 \end{itemize}
 
-De extins:
+După aproape 20 de ani de predat, mă consider, în continuare, una dintre cele mai entuziaste persoane în fața studenților.
+Îmi place să țin cursuri, îmi place să țin laboratoare, îmi place să port discuții cu studenții, îmi place să mentorez studenți, îmi place să dau sfaturi, îmi place să înțeleg ce gânduri macină pe fiecare, îmi place să țin legătura cu studenții prin discuții față-în-față sau pe e-mail sau pe Teams, îmi place să fie parte din activități extracurriculare pentru studenți, îmi place să ajut în orice mod am ceva de oferit.
+
+Activitățile pe care le desfășor în folosul studenților intră în 3 categorii:
+
+\begin{enumerate}
+  \item activități tehnice extracurriculare
+  \item activități de mentorat
+  \item activități sociale și de comunitate
+\end{enumerate}
+
+În prima categorie intră activități din zonele open source, sisteme de operare, securitate și colaborări pe zona de software engineering:
 
 \begin{itemize}
   \item Security Summer School
